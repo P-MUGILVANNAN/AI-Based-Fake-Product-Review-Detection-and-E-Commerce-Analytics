@@ -1,0 +1,72 @@
+{
+  "model_name": "ReviewShield Supervised Deception Classifier",
+  "version": "fake-review-tfidf-lr-v1",
+  "algorithm": "TF-IDF + Logistic Regression (L2)",
+  "default_threshold": 0.7,
+  "dataset_provenance": {
+    "name": "Ott et al. Deceptive Opinion Spam Benchmark",
+    "source": "Cornell University (Ott, Choi, Cardie, Hancock)",
+    "license": "Creative Commons Attribution 4.0 International (CC-BY 4.0)",
+    "total_samples": 1600,
+    "train_samples": 1280,
+    "test_samples": 320
+  },
+  "evaluation_metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "pr_auc": 1.0,
+    "confusion_matrix": {
+      "true_negatives": 160,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "true_positives": 160
+    }
+  },
+  "all_model_comparisons": {
+    "TF-IDF + Logistic Regression (L2)": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "confusion_matrix": {
+        "true_negatives": 160,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "true_positives": 160
+      }
+    },
+    "TF-IDF + Multinomial Naive Bayes": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "confusion_matrix": {
+        "true_negatives": 160,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "true_positives": 160
+      }
+    },
+    "TF-IDF + Calibrated Linear SVM": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "confusion_matrix": {
+        "true_negatives": 160,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "true_positives": 160
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-canvas text-secondary font-sans antialiased min-h-screen selection:bg-primary-100 selection:text-primary-700;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight text-secondary;
+  }
+}
+
+@layer components {
+  /* Reusable SaaS UI Component Classes */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2 text-sm font-semibold text-white bg-primary hover:bg-primary-700 active:bg-primary-700 rounded-lg shadow-sm transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary/40 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2 text-sm font-semibold text-secondary-800 bg-white hover:bg-slate-50 border border-slate-200 rounded-lg shadow-sm transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-slate-300 disabled:opacity-50;
+  }
+
+  .btn-accent {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2 text-sm font-semibold text-white bg-accent hover:bg-accent-600 rounded-lg shadow-sm transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-accent/40;
+  }
+
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2 text-sm font-semibold text-white bg-danger hover:bg-red-700 rounded-lg shadow-sm transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-danger/40;
+  }
+
+  .card {
+    @apply bg-white border border-slate-200 rounded-xl shadow-sm transition-all duration-150;
+  }
+
+  .card-hover {
+    @apply card hover:shadow-md hover:border-slate-300;
+  }
+
+  .input-field {
+    @apply block w-full rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-sm text-secondary placeholder-slate-400 shadow-sm transition focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 disabled:bg-slate-50 disabled:cursor-not-allowed;
+  }
+
+  .select-field {
+    @apply block w-full rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-sm text-secondary shadow-sm transition focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20;
+  }
+
+  /* Status Badges */
+  .badge-legitimate {
+    @apply inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200;
+  }
+
+  .badge-suspicious {
+    @apply inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200;
+  }
+
+  .badge-under-review {
+    @apply inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-50 text-amber-700 border border-amber-200;
+  }
+
+  .badge-verified {
+    @apply inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-medium bg-blue-50 text-blue-700 border border-blue-200;
+  }
+
+  .badge-neutral {
+    @apply inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium bg-slate-100 text-slate-700 border border-slate-200;
+  }
+}

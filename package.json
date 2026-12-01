@@ -1,0 +1,25 @@
+{
+  "name": "reviewshield-ai-root",
+  "version": "1.0.0",
+  "description": "ReviewShield AI — AI-Based Fake Product Review Detection and E-Commerce Analytics",
+  "scripts": {
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "ml": "cd ml-service && python -m uvicorn app.main:app --reload --port 8000",
+    "test:server": "cd server && npm run test:all",
+    "test:ml": "cd ml-service && python -m tests.test_inference",
+    "build:client": "cd client && npm run build"
+  },
+  "keywords": [
+    "ieee-project",
+    "fake-reviews",
+    "nlp",
+    "fastapi",
+    "express",
+    "react",
+    "vite",
+    "mongodb"
+  ],
+  "author": "ReviewShield AI Team",
+  "license": "MIT"
+}
